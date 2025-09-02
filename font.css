@@ -1,0 +1,19 @@
+@font-face {
+    font-family: extra-bold;
+    src: url(/assets/fonts/TTNorms-ExtraBold.woff2);
+}
+
+@font-face {
+    font-family: bold;
+    src: url(/assets/fonts/TTNorms-Bold.woff2);
+}
+
+@font-face {
+    font-family: regular;
+    src: url(/assets/fonts/TTNorms-Regular.woff2);
+}
+
+@font-face {
+    font-family: medium;
+    src: url(/assets/fonts/TTNorms-Medium.woff2);
+}
